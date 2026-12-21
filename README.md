@@ -3,7 +3,7 @@
 <p align="center"><em>Made to be loved.</em></p>
 
 <p align="center">
-  Frontend engineer in Ahmedabad, India.<br>
+  Frontend developer in Ahmedabad, India.<br>
   I build interfaces that are easy to read, calm to use<br>
   and welcoming to everyone.
 </p>
